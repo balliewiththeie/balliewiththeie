@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Ballie 👋
 
-<!--
-**balliewiththeie/balliewiththeie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm exploring UI design and turning ideas into working interfaces
+with AI-assisted development tools.
 
-Here are some ideas to get you started:
+### What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+An annotation interface, with a focus on its UI and user workflow.
+It's a working project that I'm preparing to share here.
+
+### How I build
+
+I guide the design and development through prompting and iteration,
+using Codex to generate the implementation. I'm learning how the
+pieces work as I develop the project further.
