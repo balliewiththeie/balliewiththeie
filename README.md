@@ -6,11 +6,11 @@ I design responsive websites and interactive tools for inspection teams. My work
 
 <table>
 <tr>
-<td width="50%" valign="middle">
-<a href="https://balliewiththeie.github.io/Tank-Inspection-Demo/"><img width="100%" src="https://raw.githubusercontent.com/balliewiththeie/Tank-Inspection-Demo/main/docs/screenshots/finding.jpg" alt="3D tank with a selected defect and inspection notes"></a>
+<td width="50%" valign="middle" align="center">
+<a href="https://balliewiththeie.github.io/Tank-Inspection-Demo/"><img width="88%" src="tank.svg" alt="3D tank with a selected defect and inspection notes"></a>
 </td>
-<td width="50%" valign="middle">
-<a href="https://balliewiththeie.github.io/visbridges-website-design/"><img width="100%" src="https://raw.githubusercontent.com/balliewiththeie/visbridges-website-design/main/docs/showcase/desktop.jpg" alt="VISBRIDGES website with a refinery at night"></a>
+<td width="50%" valign="middle" align="center">
+<a href="https://balliewiththeie.github.io/visbridges-website-design/"><img width="88%" src="visbridges.svg" alt="VISBRIDGES website with a refinery at night"></a>
 </td>
 </tr>
 <tr>
@@ -26,11 +26,11 @@ I design responsive websites and interactive tools for inspection teams. My work
 </td>
 </tr>
 <tr>
-<td width="50%" valign="middle">
-<a href="https://balliewiththeie.github.io/panorama-annotation-reviewer/"><img width="100%" src="https://raw.githubusercontent.com/balliewiththeie/balliewiththeie/main/pipe-reviewer.png" alt="Colour-coded pipe annotations on a sample scene"></a>
+<td width="50%" valign="middle" align="center">
+<a href="https://balliewiththeie.github.io/panorama-annotation-reviewer/"><img width="88%" src="pipe.svg" alt="Colour-coded pipe annotations on a sample scene"></a>
 </td>
-<td width="50%" valign="middle">
-<a href="https://www.figma.com/proto/GMoNwg25CNMCtqmCYbTVrB/Building-Inspection-INSPO?page-id=0%3A1&amp;node-id=4-173&amp;starting-point-node-id=4%3A173&amp;scaling=scale-down"><img width="100%" src="https://raw.githubusercontent.com/balliewiththeie/building-inspection-UI-design/main/assets/screens/projects-landscape.png" alt="Tablet project library with building folders"></a>
+<td width="50%" valign="middle" align="center">
+<a href="https://www.figma.com/proto/GMoNwg25CNMCtqmCYbTVrB/Building-Inspection-INSPO?page-id=0%3A1&amp;node-id=4-173&amp;starting-point-node-id=4%3A173&amp;scaling=scale-down"><img width="88%" src="building.svg" alt="Tablet project library with building folders"></a>
 </td>
 </tr>
 <tr>
